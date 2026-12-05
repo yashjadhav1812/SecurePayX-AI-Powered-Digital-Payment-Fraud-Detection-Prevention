@@ -1,6 +1,7 @@
 <div align='center'>
 
 <img src="static/SecurePayX_icon.png" width="150" alt="Heliperion Logo">
+
 # SecurePayX-AI-Powered-Digital-Payment-Fraud-Detection-Prevention
 
 </div>
